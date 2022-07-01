@@ -17,3 +17,7 @@ Welcome to the william_cross_p1 wiki!
 [[Tuesday|Tuesday, 6/28]]
 
 [[Wednesday|Wednesday, 6/29]]
+
+[[Thursday|Thursday, 6/30]]
+
+[[Friday|Friday, 7/1]]
